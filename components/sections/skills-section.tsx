@@ -161,16 +161,16 @@ export function SkillsSection() {
 	</div>
 
     {/* Skills grid */}
-   <ul className="grid grid-cols-2 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4">
-		  {skills.map((skill) => (
-			<SkillCard
-			  key={skill.title}
-			  icon={skill.icon}
-			  title={skill.title}
-			  description={skill.description}
-			/>
-		  ))}
-	</ul>
+   <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4">
+  {skills.map((skill) => (
+    <SkillCard
+      key={skill.title}
+      icon={skill.icon}
+      title={skill.title}
+      description={skill.description}
+    />
+  ))}
+</ul>
     
     <div className="relative -my-16 md:-my-24 z-0 py-20 overflow-visible">
       <KineticMarquee 
